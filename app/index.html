@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — National Statistics Portal</title>
+<meta name="description" content="Indonesia's headline statistics: population, economy, prices, labour and regions, with sources and years.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#/"><span class="brand-mark">N</span>NusaStat<span class="brand-sub">National Statistics Portal</span></a>
+  <nav aria-label="Sections">
+    <a href="#/" data-route="/">Overview</a>
+    <a href="#/penduduk" data-route="/penduduk">Population</a>
+    <a href="#/ekonomi" data-route="/ekonomi">Economy</a>
+    <a href="#/harga" data-route="/harga">Prices</a>
+    <a href="#/tenaga-kerja" data-route="/tenaga-kerja">Labour</a>
+    <a href="#/daerah" data-route="/daerah">Regions</a>
+    <a href="#/publikasi" data-route="/publikasi">Publications</a>
+  </nav>
+</header>
+<main id="app"></main>
+<footer class="site-footer">
+  <p>NusaStat — an original national statistics portal for Indonesia. Figures are published figures; each names its source and year. Sources: BPS (Statistics Indonesia), Bank Indonesia, Ministry of Finance.</p>
+  <p>Built as a static site: no network requests, works offline on desktop and phone.</p>
+</footer>
+</body>
+</html>
